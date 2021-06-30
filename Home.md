@@ -4,4 +4,4 @@
 
 ## Welcome!
 
-- Documentation under development -
+Documentation under development!
